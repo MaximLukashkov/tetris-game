@@ -1,2 +1,2 @@
 # tetris-game
-NN that play tetris better then you
+This is project for MIPT PMBP ML 2026/2027 course.
