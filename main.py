@@ -1,6 +1,6 @@
 import pygame
 import torch
-from main import TetrisEngine
+from engine import TetrisEngine
 from train import DQNAgent
 
 CELL_SIZE = 30
